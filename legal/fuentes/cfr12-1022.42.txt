@@ -1,0 +1,8 @@
+FUENTE: https://www.ecfr.gov/current/title-12/section-1022.42 (texto vigente al 2026-11-18, bajado de https://www.ecfr.gov/api/versioner/v1/full/2026-11-18/title-12.xml?part=1022&section=1022.42)
+DESCARGADO: 2026-11-25
+NOTA: texto extraido de la pagina oficial, sin notas editoriales. Sirve para comprobar las citas de la base legal.
+---
+§ 1022.42 Reasonable policies and procedures concerning the accuracy and integrity of furnished information.
+(a) Policies and procedures. Each furnisher must establish and implement reasonable written policies and procedures regarding the accuracy and integrity of the information relating to consumers that it furnishes to a consumer reporting agency. The policies and procedures must be appropriate to the nature, size, complexity, and scope of each furnisher's activities.
+(b) Guidelines. Each furnisher must consider the guidelines in appendix E of this part in developing its policies and procedures required by this section, and incorporate those guidelines that are appropriate.
+(c) Reviewing and updating policies and procedures. Each furnisher must review its policies and procedures required by this section periodically and update them as necessary to ensure their continued effectiveness.

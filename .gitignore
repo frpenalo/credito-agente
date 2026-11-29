@@ -1,0 +1,6 @@
+# Datos personales: reportes, expedientes y cartas. NUNCA entran a git.
+casos/
+*.pdf
+*.PDF
+__pycache__/
+.pytest_cache/
